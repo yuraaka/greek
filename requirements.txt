@@ -1,0 +1,17 @@
+gTTS>=2.5
+pydub>=0.25
+spacy>=3.7
+
+# Greek spacy model (install separately):
+# python -m spacy download el_core_news_sm
+
+# Also needs ffmpeg installed on the system:
+# macOS:  brew install ffmpeg
+# Ubuntu: sudo apt install ffmpeg
+
+# For espeak offline mode (optional):
+# macOS:  brew install espeak
+# Ubuntu: sudo apt install espeak-ng
+
+# Python 3.13+ users: pydub requires audioop-lts
+# pip install audioop-lts
